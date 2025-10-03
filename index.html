@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru"> 
+<head>
+<meta charset="UTF-8">
+<title>Счестчик кликов</title>
+</head>
+<body>
+    <button id="btn">Кликни меня</button>
+</p>Ты нажал <span id="count">0</span> раз </p>
+
+<script>
+const button = document.getElementById("btn");
+const counter = document.getElementById("count");
+let count = 0;
+
+button.addEventListener("click", function() {
+    count++;
+    counter.textContent = count;
+});
+</script>
+</body>
+</html>
